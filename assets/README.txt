@@ -1,0 +1,1 @@
+Optional approved artwork and public resume PDF only. Never add confidential employer or candidate data.

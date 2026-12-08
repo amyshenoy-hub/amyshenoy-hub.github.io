@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="People Analytics case study by Amrutha Shenoy, exploring workforce headcount, employee exits and tenure using Excel, SQL and Power BI.">
+  <title>People Analytics | Amrutha Shenoy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html#home">
+    <svg viewBox="0 0 64 64" aria-label="AS emblem">
+      <circle cx="32" cy="32" r="27" fill="#d9d2eb" stroke="#292631" stroke-width="1.4"/>
+      <circle cx="32" cy="32" r="23" fill="none" stroke="#81739e" stroke-dasharray="2 4"/>
+      <text x="32" y="39" text-anchor="middle" font-family="Georgia" font-size="23" font-style="italic" fill="#292631">AS</text>
+    </svg>
+    <b>AMRUTHA<span>.</span>SHENOY</b>
+  </a>
+  <button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav>
+    <a href="index.html#about">THE PERSON</a>
+    <a href="index.html#experience">THE WORK</a>
+    <a href="index.html#projects">PROJECTS</a>
+    <a href="index.html#outside">OFF THE CLOCK</a>
+    <a href="index.html#contact">SAY HELLO</a>
+  </nav>
+  <small class="stamp">OPEN TAB: HUMAN BEHAVIOUR ↗</small>
+</header>
+
+<main class="case-study">
+  <section class="case-hero">
+    <p class="label">PROJECT 02 / PEOPLE ANALYTICS</p>
+    <span class="case-status">COMPLETED · 2026</span>
+    <h1>Understanding the<br>people behind the numbers.</h1>
+    <p class="case-intro">
+      A workforce analytics project examining employee headcount,
+      exits, exit types and tenure using 200 synthetic employee records
+      for a fictional Singapore-based technology company.
+    </p>
+    <div class="case-tags">
+      <span>EXCEL</span><span>SQL</span><span>POWER BI</span>
+      <span>PEOPLE ANALYTICS</span><span>WORKFORCE INSIGHTS</span>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <p class="label">01 / THE CONTEXT</p>
+    <h2>Turning employee data into workforce insight.</h2>
+    <p>
+      Workforce data can help HR teams understand organisational
+      composition, employee movement and tenure. Individual metrics
+      become more useful when examined together and interpreted in context.
+    </p>
+    <p>
+      This project explores a fictional organisation, Northstar Digital,
+      using a synthetic employee dataset to examine active headcount,
+      recorded exits, exit types and average active employee tenure.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">02 / THE DATA</p>
+    <h2>200 employee records. A workforce snapshot.</h2>
+    <div class="case-metrics">
+      <div><b>200</b><span>EMPLOYEE RECORDS</span></div>
+      <div><b>155</b><span>ACTIVE EMPLOYEES</span></div>
+      <div><b>45</b><span>RECORDED EXITS</span></div>
+      <div><b>35</b><span>VOLUNTARY EXITS</span></div>
+      <div><b>10</b><span>INVOLUNTARY EXITS</span></div>
+    </div>
+    <p>
+      The dataset contains department, job level, employment type,
+      hire date, location, exit date and exit type. The reporting
+      snapshot is 30 November 2026.
+    </p>
+    <p class="case-note">
+      All 200 employee records are synthetic and were created for
+      independent portfolio analysis. No confidential employer
+      or employee information was used.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">03 / THE APPROACH</p>
+    <h2>One dataset. Three analytical tools.</h2>
+    <div class="case-method">
+      <article>
+        <span>01</span><h3>Data preparation</h3>
+        <p>Prepared a structured synthetic employee dataset and checked key identifiers and workforce fields.</p>
+      </article>
+      <article>
+        <span>02</span><h3>Excel analysis</h3>
+        <p>Calculated active headcount, recorded exits, exit proportion and average active tenure.</p>
+      </article>
+      <article>
+        <span>03</span><h3>SQL analysis</h3>
+        <p>Used SQLite queries to examine headcount and exits by department, exit type, tenure and exit year.</p>
+      </article>
+      <article>
+        <span>04</span><h3>Power BI reporting</h3>
+        <p>Created DAX measures, KPI cards, department comparisons, an exit trend and interactive department and location slicers.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <p class="label">04 / THE DASHBOARD</p>
+    <h2>A workforce view at a glance.</h2>
+    <p>
+      The Power BI dashboard brings together active headcount,
+      recorded exits, employee exit proportion and average active
+      tenure, with department and location filters.
+    </p>
+    <figure class="case-dashboard-image">
+      <img src="assets/PowerBI_People_Analytics_Dashboard.png"
+           alt="Northstar Digital People Analytics Power BI dashboard">
+      <figcaption>POWER BI PEOPLE ANALYTICS DASHBOARD</figcaption>
+    </figure>
+  </section>
+
+  <section class="case-section">
+    <p class="label">05 / THE FINDINGS</p>
+    <h2>What the workforce snapshot revealed.</h2>
+    <div class="case-findings">
+      <article>
+        <b>22.5%</b><h3>Employee exit proportion</h3>
+        <p>45 recorded exits among 200 employee records. This is a dataset proportion, not an annual turnover rate.</p>
+      </article>
+      <article>
+        <b>77.8%</b><h3>Voluntary share of exits</h3>
+        <p>35 of the 45 recorded exits were classified as voluntary.</p>
+      </article>
+      <article>
+        <b>57</b><h3>Active Technology employees</h3>
+        <p>Technology had the largest active workforce across the six departments.</p>
+      </article>
+      <article>
+        <b>2.16 years</b><h3>Average active tenure</h3>
+        <p>Average tenure among the 155 employees recorded as active at the snapshot date.</p>
+      </article>
+    </div>
+    <p>
+      Technology also recorded the highest number of exits (15).
+      Average active tenure ranged from 1.56 years in Sales to
+      2.89 years in HR.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">06 / RECOMMENDATIONS</p>
+    <h2>Questions HR teams could investigate next.</h2>
+    <ul class="case-recommendations">
+      <li>Examine voluntary exits through exit interviews and employee feedback to understand potential reasons for departure.</li>
+      <li>Review Sales onboarding, role expectations and development pathways in light of its comparatively lower average active tenure.</li>
+      <li>Examine Technology exits alongside its larger workforce size rather than relying on exit counts alone.</li>
+      <li>Maintain consistent monthly workforce reporting to monitor headcount and employee movement over time.</li>
+    </ul>
+    <p class="case-note">
+      These are exploratory observations from a synthetic dataset.
+      The data does not include exit reasons, engagement, compensation
+      or performance information, and does not establish causation.
+      The 2026 exit observation period ends on 30 November 2026.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">07 / THE TOOLKIT</p>
+    <h2>Skills demonstrated.</h2>
+    <div class="case-tags">
+      <span>PEOPLE ANALYTICS</span><span>EXCEL</span><span>SQL / SQLITE</span>
+      <span>POWER BI</span><span>DAX</span><span>DATA VALIDATION</span>
+      <span>WORKFORCE REPORTING</span><span>DATA VISUALISATION</span>
+    </div>
+  </section>
+
+  <section class="case-ending">
+    <p class="label">EXPLORE THE PROJECT</p>
+    <h2>People insights, backed by data.</h2>
+    <a href="https://github.com/amyshenoy-hub/people-analytics" target="_blank" rel="noopener noreferrer">
+      VIEW GITHUB REPOSITORY ↗
+    </a>
+    <a href="index.html#projects">← BACK TO ALL PROJECTS</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <b>AMRUTHA.SHENOY</b>
+  <span>MADE WITH CURIOSITY & TOO MANY TABS OPEN.</span>
+  <a href="index.html#home">BACK TO TOP ↑</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
