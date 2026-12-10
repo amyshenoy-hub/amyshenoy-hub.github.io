@@ -7,21 +7,19 @@ Responsive static website built with HTML, CSS and JavaScript.
 - `script.js`: mobile navigation, cursor-following cherub and subtle emblem parallax
 - `assets/`: optional approved artwork and public resume PDF
 
-## Preview
-Open `index.html` in Chrome, or open this folder in VS Code and use Live Server.
+## About
 
-## Before publishing
-- Verify all dates and experience details against your resume.
-- Confirm the email address is suitable for public display.
-- Add a LinkedIn URL if desired.
-- Add a resume PDF only if you want it publicly downloadable.
-- Keep project statuses accurate. Dashboard figures 248 / 64 / 18 are illustrative only.
-- Do not upload confidential employee, candidate or employer information.
+I am an MSc in Management candidate at Singapore Management University, with a BBA in Human Resources and International Business, an IHRP Certified Associate credential, and practical experience across Talent Acquisition, HR Operations, recruitment strategy and HR documentation.
 
-## GitHub Pages
-Upload the contents of this folder to the root of a GitHub repository. Open Settings → Pages, select deployment from the `main` branch and `/ (root)`, then save.
+This portfolio showcases my work and growing interests in People Analytics, HR Technology and AI-driven HR solutions, combining my understanding of human resources with data-driven problem-solving and technology.
 
-The pointer-following illustration is disabled for touch devices and visitors who request reduced motion.
+## Portfolio
+
+**Explore my work:** [https://amyshenoy-hub.github.io](https://amyshenoy-hub.github.io)
+
+## Contact
+
+For professional opportunities and collaborations, feel free to connect with me through my portfolio.
 
 
-This refined version preserves the original V2 layout and visual structure. It updates selected copy, credentials, campus involvement, the small cursor-following mascot, and a few decorative details only.
+
