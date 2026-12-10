@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Northstar HR Assistant case study by Amrutha Shenoy — a local AI-powered HR policy assistant built with Python, Streamlit, Ollama and Llama 3.2.">
+  <title>Northstar HR Assistant | Amrutha Shenoy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html#home">
+    <svg viewBox="0 0 64 64" aria-label="AS emblem">
+      <circle cx="32" cy="32" r="27" fill="#d9d2eb" stroke="#292631" stroke-width="1.4"/>
+      <circle cx="32" cy="32" r="23" fill="none" stroke="#81739e" stroke-dasharray="2 4"/>
+      <text x="32" y="39" text-anchor="middle" font-family="Georgia" font-size="23" font-style="italic" fill="#292631">AS</text>
+    </svg>
+    <b>AMRUTHA<span>.</span>SHENOY</b>
+  </a>
+  <button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav>
+    <a href="index.html#about">THE PERSON</a>
+    <a href="index.html#experience">THE WORK</a>
+    <a href="index.html#projects">PROJECTS</a>
+    <a href="index.html#outside">OFF THE CLOCK</a>
+    <a href="index.html#contact">SAY HELLO</a>
+  </nav>
+  <small class="stamp">OPEN TAB: HUMAN BEHAVIOUR ↗</small>
+</header>
+
+<main class="case-study">
+  <section class="case-hero">
+    <p class="label">PROJECT 03 / HR TECHNOLOGY & AI</p>
+    <span class="case-status">COMPLETED · 2026</span>
+    <h1>An HR helpdesk,<br>with a brain.</h1>
+    <p class="case-intro">
+      A local AI-powered HR operations assistant that answers employee questions
+      using a fictional company policy knowledge base. Built with Python, Streamlit,
+      Ollama and Llama 3.2, the prototype retrieves relevant policy sections and
+      displays source references alongside its responses.
+    </p>
+    <div class="case-tags">
+      <span>PYTHON</span><span>STREAMLIT</span><span>OLLAMA</span>
+      <span>LLAMA 3.2 · 3B</span><span>RAG</span><span>HR TECHNOLOGY</span>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <p class="label">01 / THE CONTEXT</p>
+    <h2>Making everyday HR information easier to find.</h2>
+    <p>
+      Employees regularly need quick answers to practical questions about leave,
+      working hours, remote work, onboarding and workplace conduct. Finding the
+      relevant policy section can take time, particularly when information is
+      spread across multiple documents.
+    </p>
+    <p>
+      This project explores how a lightweight AI assistant could make a fictional
+      organisation's HR policy information easier to access while keeping the
+      underlying policy source visible.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">02 / THE SOLUTION</p>
+    <h2>A policy assistant grounded in a small HR knowledge base.</h2>
+    <p>
+      Northstar HR Assistant lets a user submit a natural-language HR question.
+      Python searches the policy documents, selects relevant sections and passes
+      those sections to a locally hosted language model. The application then
+      displays the generated response and the policy sources used.
+    </p>
+    <div class="case-findings">
+      <article>
+        <b>05</b>
+        <h3>Fictional HR policies</h3>
+        <p>Five Markdown documents covering leave, attendance, flexible work, onboarding and conduct.</p>
+      </article>
+      <article>
+        <b>03</b>
+        <h3>Retrieved sections</h3>
+        <p>The retrieval function ranks matching policy sections and returns up to three relevant chunks.</p>
+      </article>
+      <article>
+        <b>Local</b>
+        <h3>AI inference</h3>
+        <p>Llama 3.2 (3B) runs locally through Ollama rather than relying on a paid hosted model API.</p>
+      </article>
+      <article>
+        <b>Source-led</b>
+        <h3>Visible references</h3>
+        <p>Responses identify the policy filename and section, with source details available in the interface.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <p class="label">03 / THE ARCHITECTURE</p>
+    <h2>From employee question to policy-grounded response.</h2>
+    <div class="case-method">
+      <article>
+        <span>01</span>
+        <h3>Question input</h3>
+        <p>The employee enters a question in the Streamlit chat interface.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h3>Policy loading</h3>
+        <p>Python loads the Markdown policy files and splits documents into heading-based sections.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h3>Retrieval and ranking</h3>
+        <p>Keyword matching, selected query expansions and relevance scoring identify the most relevant sections.</p>
+      </article>
+      <article>
+        <span>04</span>
+        <h3>Local generation</h3>
+        <p>The retrieved text and employee question are sent to Llama 3.2 (3B) through Ollama.</p>
+      </article>
+      <article>
+        <span>05</span>
+        <h3>Answer and sources</h3>
+        <p>The interface displays the generated response and expandable policy source references.</p>
+      </article>
+    </div>
+    <p class="case-note">
+      The project uses a lightweight Retrieval-Augmented Generation (RAG) pattern.
+      Retrieval is currently keyword-based; it does not use embeddings, a vector
+      database or semantic similarity search.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">04 / THE KNOWLEDGE BASE</p>
+    <h2>Five policy areas. One searchable reference point.</h2>
+    <div class="case-method">
+      <article><span>01</span><h3>Leave and time off</h3><p>Annual leave, sick leave and related request procedures.</p></article>
+      <article><span>02</span><h3>Working hours and attendance</h3><p>Standard working hours, attendance expectations and exceptions.</p></article>
+      <article><span>03</span><h3>Remote and flexible work</h3><p>Remote-work arrangements, approval and request timelines.</p></article>
+      <article><span>04</span><h3>Onboarding and probation</h3><p>Joining processes and the fictional standard probation arrangement.</p></article>
+      <article><span>05</span><h3>Code of conduct and escalation</h3><p>Expected conduct, raising concerns and HR escalation routes.</p></article>
+    </div>
+    <p class="case-note">
+      All policy content is fictional and was created specifically for this portfolio
+      prototype. It is not based on confidential employer documents.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">05 / TESTING & VALIDATION</p>
+    <h2>Checking whether the right policy sections are retrieved.</h2>
+    <p>
+      A small retrieval test script checks four representative questions against
+      the knowledge base. The test cases cover annual leave entitlement, remote-work
+      request timing, reporting a concern involving a manager, and overtime pay.
+    </p>
+    <div class="case-findings">
+      <article><b>01</b><h3>Annual leave</h3><p>Checks retrieval of the leave entitlement section.</p></article>
+      <article><b>02</b><h3>Remote work</h3><p>Checks retrieval of the remote-work request process.</p></article>
+      <article><b>03</b><h3>Escalation</h3><p>Checks retrieval of the route for raising a concern involving a manager.</p></article>
+      <article><b>04</b><h3>Policy gaps</h3><p>Checks whether an overtime-rate question is directed to the working-hours policy rather than answered with an invented rate.</p></article>
+    </div>
+    <p class="case-note">
+      These are focused prototype tests, not a comprehensive accuracy benchmark.
+      Retrieval quality and generated answers still require broader evaluation.
+    </p>
+  </section>
+
+  <section class="case-section">
+    <p class="label">06 / PRIVACY & LIMITATIONS</p>
+    <h2>Local processing, with clear boundaries.</h2>
+    <p>
+      The language model runs locally through Ollama, so the prototype does not
+      require a paid OpenAI API. The knowledge base contains fictional policy
+      documents and no real employee records.
+    </p>
+    <ul class="case-recommendations">
+      <li>Keyword-based retrieval can miss relevant passages when users phrase questions unexpectedly.</li>
+      <li>Generated responses may be incomplete or inaccurate and should be checked against the source policy.</li>
+      <li>The prototype does not connect to an HRIS, payroll platform or employee database.</li>
+      <li>It is not designed for production use and does not implement enterprise authentication or role-based access controls.</li>
+    </ul>
+  </section>
+
+  <section class="case-section">
+    <p class="label">07 / THE TOOLKIT</p>
+    <h2>Skills demonstrated.</h2>
+    <div class="case-tags">
+      <span>PYTHON</span><span>STREAMLIT</span><span>OLLAMA</span>
+      <span>LLAMA 3.2</span><span>RAG FUNDAMENTALS</span>
+      <span>INFORMATION RETRIEVAL</span><span>PROMPT DESIGN</span>
+      <span>HR TECHNOLOGY</span><span>APPLICATION TESTING</span>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <p class="label">08 / WHAT I WOULD BUILD NEXT</p>
+    <h2>From prototype to a more capable HR assistant.</h2>
+    <ul class="case-recommendations">
+      <li>Introduce embedding-based semantic retrieval and evaluate it against the current keyword approach.</li>
+      <li>Add a controlled workflow for uploading and updating policy documents.</li>
+      <li>Expand testing to cover ambiguous questions, missing policy information and unsupported requests.</li>
+      <li>Explore authentication, role-based access and secure integration patterns before any production deployment.</li>
+    </ul>
+  </section>
+
+  <section class="case-ending">
+    <p class="label">EXPLORE THE PROJECT</p>
+    <h2>HR information, made easier to navigate.</h2>
+    <a href="https://github.com/amyshenoy-hub/hr-ai-assistant" target="_blank" rel="noopener noreferrer">
+      VIEW GITHUB REPOSITORY ↗
+    </a>
+    <a href="index.html#projects">← BACK TO ALL PROJECTS</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <b>AMRUTHA.SHENOY</b>
+  <span>MADE WITH CURIOSITY & TOO MANY TABS OPEN.</span>
+  <a href="index.html#home">BACK TO TOP ↑</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
